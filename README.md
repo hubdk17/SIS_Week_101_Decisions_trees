@@ -1,0 +1,1 @@
+Decision Trees work on the premise of splitting the data effectively using the most suitable splitting points and nodes. Bagging method, which distributes the data points to different trees, provides us with a base for Random Forest.
